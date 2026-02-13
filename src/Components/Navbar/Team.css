@@ -1,0 +1,160 @@
+/* =========================
+   TEAM SECTION
+========================= */
+
+.team-section {
+ max-width: 1200px;
+  margin: 0 auto;
+  padding: 80px 20px;
+}
+
+/* HEADER */
+.team-header {
+  display: flex;
+  align-items: flex-start;
+  gap: 40px;
+  margin-bottom: 60px;
+}
+
+.team-badge {
+  background: #b7ff5a;
+  padding: 6px 14px;
+  font-weight: 600;
+  border-radius: 8px;
+  font-size: 14px;
+}
+
+.team-subtitle {
+  max-width: 520px;
+  line-height: 1.6;
+  font-size: 16px;
+}
+
+/* GRID */
+.team-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 30px;
+}
+
+/* CARD */
+.team-card {
+  border: 2px solid #111;
+  border-radius: 24px;
+  padding: 30px;
+  background: #fff;
+  display: flex;
+  flex-direction: column;
+  transition: 0.3s ease;
+}
+
+/* Hover effect */
+.team-card:hover {
+  transform: translateY(-6px);
+  box-shadow: 0 15px 35px rgba(0,0,0,0.08);
+}
+
+/* TOP SECTION */
+.team-top {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  margin-bottom: 20px;
+}
+
+.team-img {
+  width: 90px;
+  border-radius: 12px;
+}
+
+.team-link img {
+  width: 24px;
+}
+
+/* NAME */
+.team-card h3 {
+  font-size: 18px;
+  font-weight: 600;
+  margin: 0;
+}
+
+.team-role {
+  font-size: 14px;
+  color: #555;
+  margin-top: 4px;
+}
+
+/* DIVIDER */
+.team-divider {
+  height: 1px;
+  background: #e5e5e5;
+  margin: 18px 0;
+}
+
+/* DESCRIPTION */
+.team-desc {
+  font-size: 14px;
+  line-height: 1.7;
+  margin-top: auto;
+  color: #333;
+}
+
+/* BUTTON WRAP — LEFT ALIGNED */
+.team-btn-wrap {
+  margin-top: 50px;
+  display: flex;
+  justify-content: flex-end; 
+    /* changed from flex-end */
+}
+
+.team-btn {
+  padding: 14px 28px;
+  border: none;
+  background-color: #111;
+  color: #fff;
+  border-radius: 999px;
+  font-size: 14px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: 0.3s ease;
+
+}
+
+.team-btn:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 12px 25px rgba(0,0,0,0.15);
+}
+
+
+/* =========================
+   RESPONSIVE
+========================= */
+
+@media (max-width: 1024px) {
+  .team-section {
+    padding: 80px 40px;
+  }
+}
+
+@media (max-width: 900px) {
+  .team-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (max-width: 768px) {
+  .team-section {
+    padding: 10px 20px;
+  }
+
+  .team-header {
+    flex-direction: column;
+    gap: 20px;
+  }
+}
+
+@media (max-width: 600px) {
+  .team-grid {
+    grid-template-columns: 1fr;
+  }
+}

@@ -1,0 +1,108 @@
+/* Container */
+.accordion-container {
+  max-width: 1200px;
+  margin: 50px auto;
+  padding: 0 20px;
+  font-family: 'Arial', sans-serif;
+}
+
+/* Heading */
+.accordion-heading {
+  font-size: 2rem;
+  color: #2b2b2b;
+  margin-bottom: 5px;
+  background-color: #B9FF66;
+  display: inline-block;
+  padding: 8px 15px;
+  border-radius: 6px;
+}
+
+.accordion-subtitle {
+  font-size: 0.95rem;
+  color: #555;
+  margin-bottom: 25px;
+}
+
+/* Card */
+.accordion-card {
+  background: #f8f8f8;
+  border-radius: 12px;
+  margin-bottom: 15px;
+  overflow: hidden;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.05);
+  transition: all 0.3s ease;
+}
+
+/* Active card */
+.accordion-card.active {
+  background-color: #B9FF66;
+}
+
+/* Header */
+.accordion-header {
+  display: flex;
+  align-items: center;
+  padding: 18px 20px;
+  cursor: pointer;
+}
+
+.accordion-number {
+  font-weight: bold;
+  font-size: 1.1rem;
+  margin-right: 15px;
+  min-width: 35px;
+}
+
+.accordion-title {
+  flex: 1;
+  font-size: 1rem;
+  font-weight: 500;
+}
+
+.accordion-icon {
+  width: 35px;
+  height: 35px;
+  border: 2px solid #333;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 1.2rem;
+  font-weight: bold;
+  transition: all 0.3s ease;
+}
+
+/* Content */
+.accordion-content {
+  max-height: 0;
+  padding: 0 20px;
+  overflow: hidden;
+  transition: all 0.4s ease;
+}
+
+.accordion-card.active .accordion-content {
+  max-height: 500px;
+  padding: 15px 20px 20px 20px;
+}
+
+/* Paragraph inside content */
+.accordion-content p {
+  margin: 5px 0;
+  line-height: 1.5;
+  font-size: 0.95rem;
+  color: #2b2b2b;
+}
+
+/* Responsive */
+@media screen and (max-width: 768px) {
+  .accordion-heading {
+    font-size: 1.5rem;
+  }
+  .accordion-header {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+  .accordion-icon {
+    margin-top: 10px;
+  }
+}

@@ -1,0 +1,139 @@
+/* ===============================
+   MAIN SECTION
+================================= */
+.testimonial-section {
+  max-width: 1200px;
+  margin: 40px auto;
+  padding: 40px 20px;
+  background-color: #000;
+  color: #fff;
+  border-radius: 20px;
+  font-family: Arial, sans-serif;
+  text-align: center;
+  position: relative;
+}
+
+/* ===============================
+   HEADING
+================================= */
+.testimonial-heading {
+  font-size: 42px;
+  font-weight: 700;
+  margin-bottom: 25px;
+  color: #B9FF66;
+}
+
+/* ===============================
+   CAROUSEL
+================================= */
+.testimonial-carousel {
+  overflow: hidden;
+}
+
+.testimonial-track {
+  display: flex;
+  gap: 25px;
+  transition: transform 0.5s ease-in-out;
+}
+
+/* ===============================
+   CARD
+================================= */
+.testimonial-card {
+  flex: 0 0 calc(33.333% - 17px);
+  background: #111;
+  padding: 28px;
+  border-radius: 18px;
+  text-align: left;
+  min-height: 240px;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  transition: transform 0.3s ease;
+}
+
+.testimonial-card:hover {
+  transform: translateY(-6px);
+}
+
+.testimonial-line {
+  font-size: 16px;
+  line-height: 1.7;
+  color: #ddd;
+}
+
+.testimonial-name {
+  font-size: 18px;
+  font-weight: bold;
+  margin-top: 15px;
+}
+
+.testimonial-title {
+  font-size: 14px;
+  color: #aaa;
+}
+
+/* ===============================
+   STARS
+================================= */
+.stars {
+  margin-top: 15px;
+}
+
+.star {
+  width: 18px;
+  margin-right: 4px;
+  opacity: 0.7;
+}
+
+.star.active {
+  opacity: 1;
+}
+
+
+/* ===============================
+   TABLET
+================================= */
+@media (max-width: 992px) {
+
+  .testimonial-card {
+    flex: 0 0 calc(50% - 12px);
+  }
+
+  .testimonial-heading {
+    font-size: 32px;
+  }
+}
+
+/* ===============================
+   MOBILE
+================================= */
+@media (max-width: 576px) {
+
+  .testimonial-section {
+    margin: 25px 15px;
+    padding: 25px 15px;
+  }
+
+  .testimonial-card {
+    flex: 0 0 100%;
+  }
+
+  .testimonial-heading {
+    font-size: 24px;
+    margin-bottom: 20px;
+  }
+
+  .testimonial-line {
+    font-size: 14px;
+  }
+
+  .testimonial-name {
+    font-size: 16px;
+  }
+
+  .testimonial-title {
+    font-size: 13px;
+  }
+
+}
